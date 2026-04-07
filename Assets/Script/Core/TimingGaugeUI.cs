@@ -112,7 +112,7 @@ namespace KuzuSamurai.UI
         }
 
         void JudgeInput(float p01)
-        {
+        {            
             float from = Mathf.Min(_req.successFrom01, _req.successTo01);
             float to = Mathf.Max(_req.successFrom01, _req.successTo01);
             float grace = Mathf.Max(0f, _req.graceWidth01);
